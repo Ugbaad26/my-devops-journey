@@ -7,11 +7,11 @@ Document your completed labs here.
 When documenting a lab, include:
 
 ```markdown
-# Lab: [Lab Name]
+# Lab: [Artheitic Script]
 
 ## Objective
 
-What was the goal?
+Aim of this script is to Create a script that takes two numbers as input and performs basic arithmetic operations (addition, subtraction, multiplication, division)
 
 ## Commands Used
 
